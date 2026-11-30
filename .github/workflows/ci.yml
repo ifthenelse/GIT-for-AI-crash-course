@@ -27,7 +27,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           VITE_API_URL: ${{ vars.VITE_API_URL }}
       - run: npm run audit:seo
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         with:
           name: web-${{ github.sha }}
           path: dist
