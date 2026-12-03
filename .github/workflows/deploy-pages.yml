@@ -27,7 +27,7 @@ jobs:
           VITE_API_URL: ${{ vars.VITE_API_URL }}
       - run: npm run audit:seo
       - run: echo gitbydoing.com > dist/CNAME
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
